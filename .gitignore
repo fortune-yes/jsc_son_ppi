@@ -179,3 +179,17 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+#model
+*.pt
+*.npz
+*.npy
+history.json
+progress.json
+result.json
+predictions*
+*.vtk
+*.csv
+*.log
+outputs/
+checkpoints/
+*.zip
